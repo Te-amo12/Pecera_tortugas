@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "lib": [
+      "ES2020",
+      "DOM"
+    ],
+    "outFile": "js/app.js",
+    "rootDir": "src",
+    "strict": false,
+    "noImplicitAny": false,
+    "removeComments": false
+  },
+  "files": [
+    "src/00-util.ts",
+    "src/01-audio.ts",
+    "src/10-escena.ts",
+    "src/11-mar3d.ts",
+    "src/20-criaturas.ts",
+    "src/21-sprites.ts",
+    "src/30-props.ts",
+    "src/40-particulas.ts",
+    "src/50-interfaz.ts",
+    "src/60-amor.ts",
+    "src/99-main.ts"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "pecera",
+  "private": true,
+  "scripts": {
+    "compilar": "tsc -p .",
+    "vigilar": "tsc -p . --watch"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.0"
+  }
+}
